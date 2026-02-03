@@ -1,0 +1,30 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+*.log
+
+# SQL Credentials
+.env
+
+# Virtual environment
+.env/
+venv/
+.envrc
+
+# OS-specific
+.DS_Store
+
+# Data files
+data/*
+!data/.gitkeep
+
+# Models
+models/*
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Other files
+test.ipynb
+notebooks/EDA.ipynb
